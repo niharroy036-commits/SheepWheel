@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "shipwheel",
+  "version": "${version}",
+  "name": "Ship Wheel",
+  "description": "Place a ship wheel on a block and steer everything connected to it.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.shipwheel.ShipWheelMod"],
+    "client": ["com.shipwheel.ShipWheelClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

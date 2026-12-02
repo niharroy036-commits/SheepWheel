@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "shipwheel:block/ship_wheel" },
+    "facing=east":  { "model": "shipwheel:block/ship_wheel", "y": 90 },
+    "facing=south": { "model": "shipwheel:block/ship_wheel", "y": 180 },
+    "facing=west":  { "model": "shipwheel:block/ship_wheel", "y": 270 }
+  }
+}
